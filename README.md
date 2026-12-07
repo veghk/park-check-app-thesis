@@ -1,5 +1,8 @@
 # Park Check
 
+[![Tests](https://github.com/veghk/park-check-app-thesis/actions/workflows/tests.yml/badge.svg)](https://github.com/veghk/park-check-app-thesis/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Mobile parking enforcement app. An enforcer points the phone camera at a car, the app finds and reads the licence plate on the device, checks it against the company's registered plates, and lets the enforcer issue a violation on the spot.
 
 <!-- demo GIF here -->
@@ -50,7 +53,7 @@ OCR uses the pre-trained `european-plates-mobile-vit-v2` model.
 ## Setup
 
 ```bash
-# create a .env file in the project root with SECRET_KEY and DB creds
+cp .env.example .env   # then set DJANGO_SECRET_KEY and POSTGRES_PASSWORD
 docker-compose up --build -d
 docker-compose exec backend python manage.py createsuperuser
 ```
